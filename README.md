@@ -197,6 +197,10 @@ The runtime substrate for AI-native research: orchestration, execution, memory, 
   [Code](https://github.com/Future-House/ldp) · [![GitHub stars](https://img.shields.io/github/stars/Future-House/ldp?style=flat-square&label=stars)](https://github.com/Future-House/ldp/stargazers)<br>
   `Level: Platform` · `Stage: End-to-end` · `Loop: Human-in-the-loop` · `Domain: General` · `Openness: Open-source`
 
+- [TheoremOS](https://github.com/HuggingMath/theorem-os) - Agent runtime for formal mathematics that lets researchers swap proof search components and replay Lean 4 checks on candidate proofs.<br>
+  [Code](https://github.com/HuggingMath/theorem-os) · [Docs](https://github.com/HuggingMath/theorem-os/blob/df73e7cd87f04e861760a30eafb42bffc04abc0f/README_EN.md#1-replay-preset-local-lean-verification-in-5-commands-zero-api-keys) · [Homepage](https://theoremos.top/en) · [![GitHub stars](https://img.shields.io/github/stars/HuggingMath/theorem-os?style=flat-square&label=stars)](https://github.com/HuggingMath/theorem-os/stargazers)<br>
+  `Level: Platform` · `Stage: Coding` · `Loop: Human-in-the-loop` · `Domain: Math` · `Openness: Open-source`
+
 ### Research Workflow Orchestration
 
 - [ARIS: Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) - Lightweight Markdown-only research workflow kit for idea discovery, cross-model review loops, experiment automation, and paper writing across Claude Code, Codex, OpenClaw, and similar agents.<br>

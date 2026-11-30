@@ -197,6 +197,10 @@ README 可见标签采用 5 项紧凑结构：
   [代码](https://github.com/Future-House/ldp) · [![GitHub stars](https://img.shields.io/github/stars/Future-House/ldp?style=flat-square&label=stars)](https://github.com/Future-House/ldp/stargazers)<br>
   `Level: Platform` · `Stage: End-to-end` · `Loop: Human-in-the-loop` · `Domain: General` · `Openness: Open-source`
 
+- [TheoremOS](https://github.com/HuggingMath/theorem-os) - 面向形式化数学的智能体运行时，支持替换证明搜索组件，并对候选证明复跑 Lean 4 检查。<br>
+  [代码](https://github.com/HuggingMath/theorem-os) · [文档](https://github.com/HuggingMath/theorem-os/blob/df73e7cd87f04e861760a30eafb42bffc04abc0f/README_EN.md#1-replay-preset-local-lean-verification-in-5-commands-zero-api-keys) · [主页](https://theoremos.top/en) · [![GitHub stars](https://img.shields.io/github/stars/HuggingMath/theorem-os?style=flat-square&label=stars)](https://github.com/HuggingMath/theorem-os/stargazers)<br>
+  `Level: Platform` · `Stage: Coding` · `Loop: Human-in-the-loop` · `Domain: Math` · `Openness: Open-source`
+
 ### Research Workflow Orchestration
 
 - [ARIS: Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) - 轻量、仅基于 Markdown 的研究工作流编排工具包，覆盖想法发现、跨模型评审循环、实验自动化与论文写作，可运行在 Claude Code、Codex、OpenClaw 等代理环境中。<br>
