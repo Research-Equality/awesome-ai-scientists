@@ -103,7 +103,7 @@ const readmeStructure = [
       },
       {
         heading: "Agent Runtimes & Orchestration",
-        entries: ["langgraph", "autogen", "agentscope", "clawteam", "ldp"],
+        entries: ["langgraph", "autogen", "agentscope", "clawteam", "ldp", "theoremos"],
       },
       {
         heading: "Research Workflow Orchestration",

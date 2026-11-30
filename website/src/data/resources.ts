@@ -550,6 +550,30 @@ export const resources: Resource[] = [
     subgroup: "Agent Runtimes for Research",
   },
   {
+    id: "theoremos",
+    name: "TheoremOS",
+    url: "https://github.com/HuggingMath/theorem-os",
+    links: [
+      { kind: "code", url: "https://github.com/HuggingMath/theorem-os" },
+      {
+        kind: "docs",
+        url: "https://github.com/HuggingMath/theorem-os/blob/df73e7cd87f04e861760a30eafb42bffc04abc0f/README_EN.md#1-replay-preset-local-lean-verification-in-5-commands-zero-api-keys",
+      },
+      { kind: "homepage", url: "https://theoremos.top/en" },
+    ],
+    description:
+      "Agent runtime for formal mathematics that lets researchers swap proof search components and replay Lean 4 checks on candidate proofs.",
+    level: "Platform",
+    stage: "Coding",
+    loop: "Human-in-the-loop",
+    scope: "Domain-specific",
+    domain: "Math",
+    openness: "Open-source",
+    maturity: "Active Project",
+    layer: "Research Infrastructure & Platforms",
+    subgroup: "Agent Runtimes for Research",
+  },
+  {
     id: "openhands",
     name: "OpenHands",
     url: "https://github.com/All-Hands-AI/OpenHands",
