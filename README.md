@@ -124,6 +124,7 @@ Systems that attempt to cover meaningful parts of the scientific loop, from idea
 - [AGI](https://github.com/hyperspaceai/agi) - Distributed peer-to-peer research network where autonomous agents run experiments, share results, synthesize papers, and compound discoveries across shared leaderboards.<br>
   [Code](https://github.com/hyperspaceai/agi) · [![GitHub stars](https://img.shields.io/github/stars/hyperspaceai/agi?style=flat-square&label=stars)](https://github.com/hyperspaceai/agi/stargazers)<br>
   `Level: System` · `Stage: End-to-end` · `Loop: Closed-loop` · `Domain: Multi-domain` · `Openness: Open-source`
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Closed-Loop Discovery Systems
 
