@@ -453,6 +453,23 @@ export const resources: Resource[] = [
     featured: true,
   },
   {
+    id: "medresearch-ai",
+    name: "MedResearch AI",
+    url: "https://medresearch-ai.org/",
+    links: [{ kind: "homepage", url: "https://medresearch-ai.org/" }],
+    description:
+      "Hosted biomedical research workspace with MedDiscovery for candidate hypothesis generation and Hypothesis Hub for discussion and independent scrutiny.",
+    level: "Platform",
+    stage: "Ideation",
+    loop: "Human-in-the-loop",
+    scope: "Domain-specific",
+    domain: "Medicine",
+    openness: "Closed-source",
+    maturity: "Active Project",
+    layer: "Research Infrastructure & Platforms",
+    subgroup: "Research Platforms",
+  },
+  {
     id: "research-claw",
     name: "Research-Claw",
     url: "https://github.com/wentorai/Research-Claw",

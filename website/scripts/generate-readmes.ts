@@ -99,7 +99,7 @@ const readmeStructure = [
     sections: [
       {
         heading: "Research Platforms",
-        entries: ["futurehouse", "agentrxiv", "research-claw", "researchclaw"],
+        entries: ["futurehouse", "medresearch-ai", "agentrxiv", "research-claw", "researchclaw"],
       },
       {
         heading: "Agent Runtimes & Orchestration",
